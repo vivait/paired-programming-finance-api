@@ -1,47 +1,44 @@
-<h1 align="center"><a href="https://api-platform.com"><img src="https://api-platform.com/images/logos/Logo_Circle%20webby%20text%20blue.png" alt="API Platform" width="250" height="250"></a></h1>
+# 🏦 Bank Corp API Design Exercise
 
-API Platform is a next-generation web framework designed to easily create API-first projects without compromising extensibility
-and flexibility:
 
-* Design your own data model as plain old PHP classes or [**import an existing ontology**](https://api-platform.com/docs/schema-generator).
-* **Expose in minutes a hypermedia REST or a GraphQL API** with pagination, data validation, access control, relation embedding,
-  filters, and error handling...
-* Benefit from Content Negotiation: [GraphQL](https://api-platform.com/docs/core/graphql/), [JSON-LD](https://json-ld.org), [Hydra](https://hydra-cg.com),
-  [HAL](https://github.com/mikekelly/hal_specification/blob/master/hal_specification.md), [JSON:API](https://jsonapi.org/), [YAML](https://yaml.org/), [JSON](https://www.json.org/), [XML](https://www.w3.org/XML/) and [CSV](https://www.ietf.org/rfc/rfc4180.txt) are supported out of the box.
-* Enjoy the **beautiful automatically generated API documentation** ([OpenAPI](https://api-platform.com/docs/core/openapi/)).
-* Add [**a convenient Material Design administration interface**](https://api-platform.com/docs/admin) built with [React](https://reactjs.org/)
-  without writing a line of code.
-* **Scaffold fully functional Progressive-Web-Apps and mobile apps** built with [Next.js](https://api-platform.com/docs/client-generator/nextjs/) (React),
-[Nuxt.js](https://api-platform.com/docs/client-generator/nuxtjs/) (Vue.js) or [React Native](https://api-platform.com/docs/client-generator/react-native/)
-thanks to [the client generator](https://api-platform.com/docs/client-generator/) (a Vue.js generator is also available).
-* Install a development environment and deploy your project in production using **[Docker](https://api-platform.com/docs/distribution)**
-and [Kubernetes](https://api-platform.com/docs/deployment/kubernetes).
-* Easily add **[OAuth](https://oauth.net/) authentication**.
-* Create specs and tests with **[a developer friendly API testing tool](https://api-platform.com/docs/distribution/testing/)**.
+## Overview
 
-The official project documentation is available **[on the API Platform website](https://api-platform.com)**.
+Bank Corp is modernising their systems by building a RESTful API to support new frontend apps including a mobile banking app, React portal and dashboard, and third-party developer integrations. The API will sit on top of a Symfony stack using API Platform and Doctrine ORM.
 
-API Platform embraces open web standards and the
-[Linked Data](https://www.w3.org/standards/semanticweb/data) movement. Your API will automatically expose structured data.
-It means that your API Platform application is usable **out of the box** with technologies of
-the semantic web.
+You’ve joined the team as a senior dev to assist with building out the API.
 
-It also means that **your SEO will be improved** because **[Google leverages these formats](https://developers.google.com/search/docs/guides/intro-structured-data)**.
+We want to see how you requirement elicitation, coding and collaboration skills. I will act as product owner and tech lead in the exercise. 
 
-Last but not least, the server component of API Platform is built on top of the [Symfony](https://symfony.com) framework,
-while client components leverage [React](https://reactjs.org/) ([Vue.js](https://vuejs.org/) flavors are also available).
-It means that you can:
+## 🎯 Your Task
 
-* Use **thousands of Symfony bundles and React components** with API Platform.
-* Integrate API Platform in **any existing Symfony, React, or Vue application**.
-* Reuse **all your Symfony and JavaScript skills**, and benefit from the incredible amount of documentation available.
-* Enjoy the popular [Doctrine ORM](https://www.doctrine-project.org/projects/orm.html) (used by default, but fully optional:
-  you can use the data provider you want, including but not limited to MongoDB and Elasticsearch)
+You are to provide the required API functions through a RESTful API using API Platform.
 
-## Install
+## ✅ Required Functionality
 
-[Read the official "Getting Started" guide](https://api-platform.com/docs/distribution/).
+### 💁 For Members (Authenticated as Customers):
 
-## Credits
+Any member over the age of 18 can:
 
-Created by [Kévin Dunglas](https://dunglas.fr). Commercial support is available at [Les-Tilleuls.coop](https://les-tilleuls.coop).
+- View and update their own personal information.
+- View a list of their own accounts and balances.
+- Create and View transactions on their accounts.
+
+### 🏦 For Staff Members:
+
+- View and update any customer's information, accounts, and transactions
+- Create new customers.
+- Can delete customers or their accounts.
+
+## 🔐 Security Requirements
+
+- Customers must only be able to access their own data.
+- Staff can view any member's data.
+
+## 🧠 Evaluation Focus
+
+We’ll be looking at:
+- API design quality (RESTful structure, DTO use, naming)
+- Security implementation
+- Voter logic and separation of concerns
+- Collaborative skills
+- Communication & reasoning — we’ll challenge some design decisions
